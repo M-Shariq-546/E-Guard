@@ -7,6 +7,11 @@ given the option to add the program to a trusted whitelist to
 continue running as normal or added to a blacklist, terminating
 the application instantly and any other time it is detected.
 """
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import ctypes
 import sys
 import os
